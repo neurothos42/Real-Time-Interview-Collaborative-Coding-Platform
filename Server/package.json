@@ -1,0 +1,33 @@
+{
+  "name": "interview-platform-backend",
+  "version": "1.0.0",
+  "description": "Node.js + Express.js backend for the Real-Time Interview Collaborative Coding Platform (migrated from Spring Boot)",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=18.17"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/run.js unit",
+    "test:integration": "node tests/run.js integration",
+    "test:parity": "node tests/parity/run-parity.js && node tests/parity/run-logic-parity.js",
+    "check:providers": "node scripts/check-providers.js",
+    "smoke": "node scripts/smoke.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "helmet": "^7.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.6",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@stomp/stompjs": "^7.0.0",
+    "axios": "^1.7.0"
+  }
+}
